@@ -1,6 +1,6 @@
 # techshop — КР №5. SPA интернет-магазина на React
 
-[Открыть магазин на GitHub Pages](https://67mirea-monster67.github.io/kr5-react-shop/)
+[Открыть магазин на GitHub Pages](https://69mirea-anime69.github.io/kr5-react-shop/)
 
 Сидлецкий Павел Сергеевич, ЭФБО-06-25  
 Дисциплина «Фронтенд и бэкенд разработка»
